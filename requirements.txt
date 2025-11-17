@@ -1,0 +1,7 @@
+streamlit>=1.38.0
+matplotlib>=3.7.1
+seaborn>=0.12.2
+urlextract>=1.5.0
+wordcloud>=1.8.2.2
+pandas>=2.1.0
+emoji>=2.2.0
