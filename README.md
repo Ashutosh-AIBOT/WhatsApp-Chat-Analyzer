@@ -8,9 +8,9 @@
 
 ---
 
-🌐 **Live Demo:** [whatsapp-chat-analyzer-pfh1.onrender.com](https://whatsapp-chat-analyzer-pfh1.onrender.com/)
-👤 **Author:** [Ashutosh — GitHub](https://github.com/Ashutosh-AIBOT) · [LinkedIn](https://www.linkedin.com/in/ashutosh1975271/)
-💼 **Portfolio:** [ashutosh-portfolio-kappa.vercel.app](https://ashutosh-portfolio-kappa.vercel.app/)
+🌐 **Live Demo:** [whatsapp-chat-analyzer-pfh1.onrender.com](https://whatsapp-chat-analyzer-pfh1.onrender.com/)                                            
+👤 **Author:** [Ashutosh — GitHub](https://github.com/Ashutosh-AIBOT) · [LinkedIn](https://www.linkedin.com/in/ashutosh1975271/)                                            
+💼 **Portfolio:** [ashutosh-portfolio-kappa.vercel.app](https://ashutosh-portfolio-kappa.vercel.app/)                                                                
 
 ---
 

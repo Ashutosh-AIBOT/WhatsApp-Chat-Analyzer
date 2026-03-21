@@ -3,6 +3,8 @@ import preprocess, helper
 import matplotlib.pyplot as plt
 import seaborn as sns
 
+import utils.transport
+import utils.session
 st.set_page_config(page_title="WhatsApp Chat Analyzer", page_icon="💬", layout="wide")
 
 # --- Helper function for welcome message with joke ---
